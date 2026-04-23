@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Brand 1", "logo": "/images/brands/1.png" },
+  { "id": 2, "name": "Brand 2", "logo": "/images/brands/2.png" },
+  { "id": 3, "name": "Brand 3", "logo": "/images/brands/3.png" }
+]
